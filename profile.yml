@@ -1,0 +1,210 @@
+github_username: Omar-Tarrouzi
+header:
+  greeting: HELLO, I'M
+  name: Omar Tarrouzi
+  role: AI & Data Science · EMSI × Université Côte d’Azur
+  chips:
+  - DATA ENGINEERING
+  - MACHINE LEARNING
+  - AI APPLICATIONS
+  prompt: ~/lab
+  command: forward(x)
+  animation: encoder-cortex
+typewriter:
+- I turn client records into eligibility scores.
+- I connect LLM agents, tools and human review.
+- I turn course-note photos into structured PDFs.
+- I made a guitar fight particle swarms. Play it below.
+links:
+- label: LinkedIn
+  url: https://linkedin.com/in/omar-tarrouzi-20493b367
+  icon: linkedin
+- label: View my CV
+  url: https://github.com/Omar-Tarrouzi/Omar-Tarrouzi/blob/main/cv/CV_Omar_Tarrouzi.pdf
+  icon: file
+- label: Play ASCENT
+  url: https://omar-tarrouzi.github.io/Projet-IA-r-active-break-the-silence/
+  icon: globe
+about:
+  bullets:
+  - '**Final-year AI & Data Science engineering student at EMSI**, pursuing the **Master IA2 double degree at
+    Université Côte d’Azur**.'
+  - At **Banque Centrale Populaire**, Yahya Sahnoun and I worked on a distributed data pipeline and savings-product
+    eligibility scoring.
+  - I work across **data engineering, applied machine learning and AI applications**, including the APIs and interfaces
+    around them.
+  - For my reactive AI course, I built **ASCENT**, a browser game driven by steering behaviours.
+  - Looking for a **Data & AI PFE internship in Casablanca**.
+  code:
+    class_name: OmarTarrouzi
+    fields:
+      based_in: Casablanca, Morocco
+      focus:
+      - Data engineering
+      - Applied ML
+      - AI applications
+      building: GhostDesk · webcam input for Windows
+      open_to: PFE internship in Data & AI
+stack:
+- title: Data engineering
+  accent: hot
+  items:
+  - apachespark
+  - apacheairflow
+  - apachenifi
+  - minio
+  - postgresql
+  - pandas
+- title: Applied AI
+  accent: mid
+  items:
+  - python
+  - scikitlearn
+  - pytorch
+  - langchain
+  - langgraph
+  - jupyter
+- title: Apps & APIs
+  accent: glow
+  items:
+  - fastapi
+  - streamlit
+  - javascript
+  - react
+  - flask
+- title: Tools & infra
+  accent: alt
+  items:
+  - docker
+  - git
+  - linux
+  - github
+projects:
+- title: Savings eligibility
+  repo: https://github.com/Omar-Tarrouzi/big-data-project
+  description: A BCP internship project with Yahya Sahnoun. Client records move through preparation, training
+    and batch eligibility scoring.
+  tags:
+  - PySpark
+  - Airflow
+  - MinIO
+  accent: hot
+  media:
+    type: image
+    src: assets/media/scoring.svg
+  source: https://github.com/Omar-Tarrouzi/big-data-project/blob/main/dags/pipeline_scoring_epargne_dag.py
+- title: Hespress news pipeline
+  repo: https://github.com/Omar-Tarrouzi/Data-Pipeline-Hespress
+  description: Scraped news becomes Gold tables for authors, categories and publishing times, with a Streamlit
+    interface.
+  tags:
+  - Airflow
+  - Streamlit
+  - Llama 3
+  accent: mid
+  media:
+    type: image
+    src: assets/media/news.svg
+  source: https://github.com/Omar-Tarrouzi/Data-Pipeline-Hespress/blob/master/processing/generate_gold.py
+- title: Medical Agent
+  repo: https://github.com/Omar-Tarrouzi/Medical-Agent
+  description: A LangGraph supervisor routes a clinical-orientation prototype between diagnostic, physician-review
+    and report nodes.
+  tags:
+  - LangGraph
+  - FastAPI
+  - MCP
+  accent: alt
+  media:
+    type: image
+    src: assets/media/agents.svg
+  source: https://github.com/Omar-Tarrouzi/Medical-Agent/blob/main/backend/app/graph.py
+- title: SmartNotes
+  repo: https://github.com/Omar-Tarrouzi/PFA-note--making-Pipeline-Automatis-de-Notes-de-Cours-par-Vision-Num-rique-et-LLM
+  description: Course-note photos pass through a hybrid OCR and LLM pipeline to become LaTeX and PDF summaries.
+  tags:
+  - OCR
+  - LLMs
+  - Python
+  accent: glow
+  media:
+    type: image
+    src: assets/media/notes.svg
+  source: https://github.com/Omar-Tarrouzi/PFA-note--making-Pipeline-Automatis-de-Notes-de-Cours-par-Vision-Num-rique-et-LLM/blob/main/Projet_notes_cours/src/bot_telegram.py
+- title: ASCENT · Break the Silence
+  repo: https://github.com/Omar-Tarrouzi/Projet-IA-r-active-break-the-silence
+  description: A browser game where steering behaviours make particles form weapons and scatter under sonic waves.
+  tags:
+  - JavaScript
+  - p5.js
+  - Steering
+  accent: deep
+  media:
+    type: image
+    src: assets/media/ascent.svg
+  source: https://github.com/Omar-Tarrouzi/Projet-IA-r-active-break-the-silence/blob/main/README.md
+  action: play
+  open: https://omar-tarrouzi.github.io/Projet-IA-r-active-break-the-silence/
+- title: GhostDesk · in progress
+  repo: https://github.com/Omar-Tarrouzi/ghost-desk-projet-de-vision-artificielle
+  description: In progress. Input contracts and tests cover 21 hand landmarks and key events for a Windows vision
+    project.
+  tags:
+  - Python
+  - Vision
+  - Windows
+  accent: zest
+  media:
+    type: image
+    src: assets/media/hand.svg
+  source: https://github.com/Omar-Tarrouzi/ghost-desk-projet-de-vision-artificielle/blob/main/tests/test_contracts.py
+more_projects:
+- name: Tourist Guide API
+  url: https://github.com/Omar-Tarrouzi/TP3
+  what: Suggests places to visit in a given city.
+  stack: Java · JAX-RS · LangChain4j
+activity:
+  stats: true
+  top_languages: true
+  streak: false
+ending:
+  title: ONE MORE THING
+  caption: I built ASCENT for my reactive AI course. Try steering the guitar, charge a sonic wave, and break the
+    swarm.
+  url: https://omar-tarrouzi.github.io/Projet-IA-r-active-break-the-silence/
+footer: Omar Tarrouzi · Casablanca
+theme: emerald
+labs:
+- project: 0
+  summary: From client records to savings eligibility scores.
+  rows:
+  - - Problem
+    - Prepare client data and estimate savings-product eligibility.
+  - - Approach
+    - NiFi and MinIO support ingestion and storage. Airflow runs Spark jobs for dataset construction, cleaning,
+      training and batch scoring.
+  - - Result
+    - The repository contains the scoring DAG, model-training jobs and batch-scoring scripts.
+  - - Current setup
+    - The scoring population path must be configured before the final Airflow task can run.
+- project: 2
+  summary: Make the handoff between agents and human review explicit.
+  rows:
+  - - Problem
+    - Coordinate a clinical-orientation prototype with a physician-review step.
+  - - Approach
+    - A LangGraph supervisor selects diagnostic_agent, physician_review or report_agent. Diagnostic tool calls
+      return through a tools node.
+  - - Result
+    - The graph defines the routes and compiles with a local MemorySaver checkpointer outside LangGraph Studio.
+  - - Scope
+    - A course prototype. Clinical performance has not been measured in the repository.
+- project: 3
+  summary: Start a PDF summary from a photograph of class notes.
+  rows:
+  - - Problem
+    - Turn photographs of course notes into organized study material.
+  - - Approach
+    - The /process-image endpoint runs a hybrid analysis pipeline, builds LaTeX and compiles the result as a PDF.
+  - - Result
+    - The API returns the generated PDF. Test images and PDF-building code are in the repository.
